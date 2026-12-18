@@ -1,0 +1,30 @@
+# Java build output
+*.class
+/build/
+/bin/
+/target/
+
+# Eclipse workspace and local metadata
+.metadata/
+.settings/
+*.launch
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
