@@ -21,7 +21,7 @@ This project is a JSP application with MySQL JDBC. The Docker configuration in t
 
 1. Push this repository to GitHub.
 2. Sign in to Render and choose New → Blueprint.
-3. Select this repository. Render should detect Shopping_Platform/render.yaml.
+3. Select this repository. Render should detect the root-level render.yaml file; it sets the service root directory to Shopping_Platform.
 4. Create the service using the Free plan.
 5. In the service's Environment settings, add these secret values:
    - DB_URL: complete JDBC URL, including database name and required TLS query parameters.
