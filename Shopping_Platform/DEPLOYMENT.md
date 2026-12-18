@@ -15,7 +15,7 @@ This project is a JSP application with MySQL JDBC. The Docker configuration in t
 2. Create a database/schema named OnlineShopping if the provider does not create one for you.
 3. Import docs/database/schema.sql from the repository root, then verify every table and column against the JSP queries. The SQL file is a starting point and must be validated against the actual application.
 4. Create a dedicated application database user with only the permissions the app needs. Do not use a root/admin database account.
-5. Copy the provider's JDBC connection details. The full JDBC URL must begin with jdbc:mysql:// and include the provider-required TLS parameters. For a TiDB endpoint, the port is commonly 4000; use the exact host, port, database, and TLS options shown in its dashboard.
+5. Copy the provider's JDBC connection details. The full JDBC URL must begin with jdbc:mysql:// and include the provider-required TLS parameters. For TiDB Cloud Starter, the port is 4000 and TLS is required. A typical Connector/J URL is `jdbc:mysql://YOUR_HOST:4000/OnlineShopping?sslMode=VERIFY_IDENTITY`; use the exact host and connection settings shown in its dashboard. TiDB usernames include the instance prefix (copy the complete username from its Connect dialog). Java's system trust store is normally sufficient for TiDB Cloud's public certificate.
 
 ## 2. Deploy on Render
 
