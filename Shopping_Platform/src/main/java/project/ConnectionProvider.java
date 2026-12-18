@@ -7,7 +7,7 @@ public class ConnectionProvider {
 		try {
 			
 			Class.forName("com.mysql.cj.jdbc.Driver");
-			Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/OnlineShopping","root","rupam@2004");
+			Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/OnlineShopping","root","password");
 			return con;
 		}catch(Exception e) {
 			System.out.print(e);
