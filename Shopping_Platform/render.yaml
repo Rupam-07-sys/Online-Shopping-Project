@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: online-shopping-jsp
+    runtime: docker
+    rootDir: Shopping_Platform
+    dockerfilePath: ./Dockerfile
+    dockerContext: ./
+    plan: free
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: DB_URL
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
